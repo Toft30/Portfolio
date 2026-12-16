@@ -32,8 +32,17 @@ githubUrl: 'https://github.com/Toft30/BookingSide',
 underArbeid: true,
 },
 
+{
+  id: 4,
+  title: 'Ønskeliste',
+  description:
+    'Ein scraper der eg kan legge til personlige ønsker for å sjå kva side det er billigare og om prisen evt droppar',
+    techStack: ['Python'],
+    githubUrl: 'https://github.com/Toft30/PrisScraper',
+},
+
   {
-    id: 4,
+    id: 5,
     title: 'VærSide',
     description:
       'Ei lita side som kan vise vær, temp, vindhastigheit til forskjellige byar. Bruker OpenWeather API for å hente data. Sidan er laga med React og Spring Boot. Eg brukte AI for å lage design for det orkar ikkje eg :)',
@@ -43,7 +52,7 @@ underArbeid: true,
   },
 
 {
-    id: 5,
+    id: 6,
     title: 'Pokedex ML side',
     description:
       'Eit maskinlæringsprosjekt vi hadde på skule. Prosjektet er ein nettside der brukar kan legge inn stats, type og generasjon og modellen kjem til å gi dei 3 nærmaste pokemon med desse statsa. Sida er oppe gjennom streamlit',
@@ -52,7 +61,7 @@ underArbeid: true,
     demoUrl: 'https://pokepredict.streamlit.app/'
   },
 {
-    id: 6,
+    id: 7,
     title: 'NynorskWordle',
     description:
       'Vibekoda eit dagleg gjett-ord spel der poenget er å gjette eit 5 bokstavs ord ifra nynorskordboka, akkurat som Wordle',
