@@ -5,9 +5,9 @@ const projectsData = [
     id: 1,
     title: 'EzReg',
     description:
-       'Eit automatisk registreringsystem for mindre byggområder som krever manuelt innsjekk på telefon. Planen er å bruke Esp 32 og Bluetooth Beacons for automatisk registrering. Det skal da ver kopla opp mot ein nettside som viser om arbeidar er på byggplass, når dei har kome og dei har gått. Side og git kjem seinare',
-          techStack: [],
-          githubUrl: '',
+       'Automatisk registrering av kom og dro på mindre byggeplassar, der arbeidarane i dag må sjekke inn manuelt på telefonen. Kvar arbeidar ber ein Bluetooth-beacon, og ein ESP32-mottakar på plassen sender data over mobilnettet til ein Spring Boot-backend. Formennene ser kven som er på plassen, når dei kom og når dei gjekk. Den opne nettsida og innlogginga for formenn er åtskilde.',
+          techStack: ['Java', 'Spring', 'PostgreSQL', 'Thymeleaf', 'Docker'],
+          githubUrl: 'https://github.com/Toft30/EzReg',
           demoUrl: '',
   },
 
