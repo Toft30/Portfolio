@@ -8,7 +8,7 @@ const projectsData = [
        'Automatisk registrering av kom og dro på mindre byggeplassar, der arbeidarane i dag må sjekke inn manuelt på telefonen. Kvar arbeidar ber ein Bluetooth-beacon, og ein ESP32-mottakar på plassen sender data over mobilnettet til ein Spring Boot-backend. Formennene ser kven som er på plassen, når dei kom og når dei gjekk. Den opne nettsida og innlogginga for formenn er åtskilde.',
           techStack: ['Java', 'Spring', 'PostgreSQL', 'Thymeleaf', 'Docker'],
           githubUrl: 'https://github.com/Toft30/EzReg',
-          demoUrl: '',
+          underArbeid: true,
   },
 
   {
