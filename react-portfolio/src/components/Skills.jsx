@@ -11,7 +11,7 @@ const skillCategories = [
   },
   {
     category: 'Sky & DevOps',
-    skills: ['Git'],
+    skills: ['Git', 'Docker'],
   },
   {
     category: 'Utvikling & Frontend',
