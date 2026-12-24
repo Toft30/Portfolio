@@ -1,6 +1,6 @@
 const meta = [
   { label: 'Rolle', verdi: 'Dataingeniørstudent' },
-  { label: 'Base', verdi: 'Bergen, NO' },
+  { label: 'Base', verdi: 'Bergen, NO & Fosnavåg, NO' },
   { label: 'Fokus', verdi: 'Backend & data' },
   { label: 'Status', verdi: 'Open for jobb', aktiv: true },
 ]
